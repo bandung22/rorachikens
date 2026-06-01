@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rora Chiken's</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">RORA <span>Chiken's </span>Buka Setiap Hari 09.00 - 21.00 WIB</div>
+            <nav>
+                <ul>
+                    <li><a href="#home" onclick="alert('Menuju Beranda')">Home</a></li>
+                    <li><a href="#menu" class="active">Menu</a></li>
+                    <li><a href="#Promo" onclick="alert('Belum ada promo aktif saat ini')">Promo</a></li>
+                    <li><a href="#kontak" onclick="alert('Hubungi kami di: WhatsApp with +62 857-1849-5578')">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="category-section">
+        <h2>Daftar Menu Kami</h2>
+        <div class="categories">
+            <button class="cat-btn active" onclick="filterMenu('semua', this)">Semua</button>
+            <button class="cat-btn" onclick="filterMenu('ayam', this)">Ayam</button>
+            <button class="cat-btn" onclick="filterMenu('cireng', this)">Cireng</button>
+            <button class="cat-btn" onclick="filterMenu('minuman', this)">Minuman</button>
+            <button class="cat-btn" onclick="filterMenu('kebuli', this)">Nasi Kebuli</button>
+        </div>
+    </section>
+
+    <main class="menu-container">
+        
+        <div class="menu-card" data-category="ayam">
+            <div class="badge">Best Seller</div>
+            <img src="https://tse3.mm.bing.net/th/id/OIP.nmvpHZ-kYlsZxOjmonYqXQHaHt?pid=Api&P=0&h=500" alt="Ayam Geprek">
+            <div class="menu-info">
+                <h3>Ayam Geprek (Pedas/Tidak Pedas)</h3>
+                <p>Ayam goreng yang digeprek dengan sambal pedas .</p>
+                <div class="price">Rp 20.000</div>
+                <button class="order-btn" onclick="pesanMenu('Ayam Geprek')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="ayam">
+            <div class="badge">Best Seller</div>
+            <img src="https://tse3.mm.bing.net/th/id/OIP.q5jOwS0tkr9pC6oz9N8Y9QHaE7?pid=Api&P=0&h=500" alt="Ayam Bakar">
+            <div class="menu-info">
+                <h3>Ayam Bakar (Pedas/Tidak Pedas)</h3>
+                <p>Ayam bakar yang lezat dan gurih.</p>
+                <div class="price">Rp 20.000</div>
+                <button class="order-btn" onclick="pesanMenu('Ayam Bakar')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="cireng">
+            <div class="badge">Favorit</div>
+            <img src="https://tse1.mm.bing.net/th/id/OIP.3TMoVyWD6RkueTgbwWPklgHaD4?pid=Api&P=0&h=500" alt="Cireng Ayam">
+            <div class="menu-info">
+                <h3>Cireng Ayam (Pedas/Tidak Pedas)</h3>
+                <p>Pedasnya bikin seger mata</p>
+                <div class="price">Rp 3.000</div>
+                <button class="order-btn" onclick="pesanMenu('Cireng Ayam')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="cireng">
+            <div class="badge">Favorit</div>
+            <img src="https://tse3.mm.bing.net/th/id/OIP.pMjN7Cjwi6dYszUg6KdQDQHaE8?pid=Api&P=0&h=180" alt="Cireng Baso">
+            <div class="menu-info">
+                <h3>Cireng Baso (Pedas/Tidak Pedas)</h3>
+                <p>Pedasnya bikin seger mata</p>
+                <div class="price">Rp 3.000</div>
+                <button class="order-btn" onclick="pesanMenu('Cireng Baso')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="cireng">
+            <div class="badge">Favorit</div>
+            <img src="https://tse2.mm.bing.net/th/id/OIP.finrVvOac0HDuwysz_zN8gHaEK?pid=Api&P=0&h=500" alt="Cireng Baso">
+            <div class="menu-info">
+                <h3>Tahu Isi (Pedas)</h3>
+                <p>Tahu yang diisi dengan ayam lezat dan gurih.</p>
+                <div class="price">Rp 2.500</div>
+                <button class="order-btn" onclick="pesanMenu('Tahu')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="cireng">
+            <div class="badge">Favorit</div>
+            <img src="https://tse2.mm.bing.net/th/id/OIP.i5yX4aHzCbJkRhwfy7doTQHaE8?pid=Api&P=0&h=180" alt="Cireng Baso">
+            <div class="menu-info">
+                <h3>Risol  Goreng</h3>
+                <p>Risol yang digoreng hingga renyah dan gurih.</p>
+                <div class="price">Rp 2.000</div>
+                <button class="order-btn" onclick="pesanMenu('Risol')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="minuman">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.D9Rt7tTyMN7LqbYrhzsrWQHaFj?pid=Api&P=0&h=500" alt="Es Teh Manis">
+            <div class="menu-info">
+                <h3>Es Teh Manis </h3>
+                <p>Minuman buah segar dengan cincau, jeli, dan susu yang pas untuk meredakan pedas.</p>
+                <div class="price">Rp 5.000</div>
+                <button class="order-btn" onclick="pesanMenu('Es Teh Manis')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="minuman">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.8uvkYPvKVywF8Stt0gBwHwHaEK?pid=Api&P=0&h=500" alt="Es Jeruk">
+            <div class="menu-info">
+                <h3>Es Jeruk</h3>
+                <p>Es kombinasi sirup tradisional dengan isian buah segar nan melimpah.</p>
+                <div class="price">Rp 7.000</div>
+                <button class="order-btn" onclick="pesanMenu('Es Jeruk')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="kebuli">
+            <div class="badge">Favorit</div>
+            <img src="https://tse4.mm.bing.net/th/id/OIP.YrGArPpR7zbzes3lh29DhAHaE8?pid=Api&P=0&h=180" alt="Kebuli">
+            <div class="menu-info">
+                <h3>Nasi Kebuli Ayam</h3>
+                <p>Nasi yang dimasak dengan daging ayam yang lembut dan bumbu rempah yang khas.</p>
+                <div class="price">Rp 20.000</div>
+                <button class="order-btn" onclick="pesanMenu('Nasi Kebuli Ayam')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="kebuli">
+            <div class="badge">Best Seller</div>
+            <img src="https://allofresh.id/blog/wp-content/uploads/2023/04/resep-nasi-kebuli-3.jpg" alt="Kebuli">
+            <div class="menu-info">
+                <h3>Nasi Kebuli Kambing</h3>
+                <p>Nasi yang dimasak dengan daging kambing yang lembut dan bumbu rempah yang khas.</p>
+                <div class="price">Rp 30.000</div>
+                <button class="order-btn" onclick="pesanMenu('Nasi Kebuli Kambing')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="kebuli">
+            <div class="badge">Best Seller</div>
+            <img src="https://tse4.mm.bing.net/th/id/OIP.nLxuLJe3gSXvruazAXXcHAHaIM?pid=Api&P=0&h=180" alt="Kebuli">
+            <div class="menu-info">
+                <h3>Nasi Kuning Ayam</h3>
+                <p>Nasi kuning yang disajikan dengan lauk ayam yang lezat.</p>
+                <div class="price">Rp 20.000</div>
+                <button class="order-btn" onclick="pesanMenu('Nasi Kuning Ayam')">Pesan Sekarang</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RORA Chiken's.</p>
+    </footer>
+<script>
+    function filterMenu(category, element) {
+        // Kode filterMenu tetap sama seperti sebelumnya
+        let buttons = document.querySelectorAll('.cat-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        element.classList.add('active');
+
+        let cards = document.querySelectorAll('.menu-card');
+        cards.forEach(card => {
+            if (category === 'semua' || card.getAttribute('data-category') === category) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+    // --- FUNGSI PESAN MENU KE WHATSAPP ---
+    function pesanMenu(namaMenu) {
+        // 1. Ganti angka di bawah ini dengan nomor WA Admin (Gunakan format 62, jangan pakai angka 0 di depan)
+        const nomorWA = "6285718495578"; 
+        
+        // 2. Format pesan otomatis yang akan masuk ke WA
+        const pesan = "Halo admin Rora Chikens, saya mau pesan " + namaMenu + ". Apakah masih ada?";
+        
+        // 3. Mengubah teks pesan menjadi format URL yang aman
+        const pesanEncoded = encodeURIComponent(pesan);
+        
+        // 4. Membuat link WA
+        const linkWA = "https://wa.me/" + nomorWA + "?text=" + pesanEncoded;
+        
+        // 5. Membuka link WA di tab baru
+        window.open(linkWA, '_blank');
+    }
+</script>
+</body>
+</html>
